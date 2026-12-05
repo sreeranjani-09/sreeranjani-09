@@ -32,6 +32,15 @@ Web Technologies
 - Web Development
 - Database Management
 
+Areas of Interest
+
+-Quantum Computing
+-Artificial Intelligence and AI Agents
+-Agentic AI and AI-Assisted Development Tools
+-GPU Programming and Spatial Computing
+-FinTech and Industrial Cloud Platforms
+-Software Engineering Practices and Tools
+
 ⭐ Thanks for visiting my profile!
 
 
