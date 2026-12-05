@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hey there! 👋 I'm sree
 
-<!--
-**sreeranjani-09/sreeranjani-09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student | 💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about programming, learning new technologies, and solving problems through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🎓 Engineering Student
+- 💻 Interested in Software Development
+- 🌱 Continuously learning and improving my coding skills
+- 🧩 Enjoy solving programming challenges
+- 🎯 Working towards becoming a skilled developer
+
+ Technical Skills
+
+Programming Languages
+
+- Python
+- C++
+- SQL
+
+Web Technologies
+
+- HTML (Basics)
+- CSS (Basics)
+
+ 📚 Currently Exploring
+
+- Data Structures and Algorithms
+- Problem Solving
+- Web Development
+- Database Management
+
+⭐ Thanks for visiting my profile!
+
+
+
